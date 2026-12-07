@@ -6,7 +6,7 @@ dependencies = [
     "boto3>=1.38",
     "fastapi>=0.115",
     "pydantic>=2.11",
-    "pydantic-settings>=2.4",
+    "pydantic-settings>=2.14.2",
     "mangum>=0.19",
     "structlog>=24.4",
 ]
